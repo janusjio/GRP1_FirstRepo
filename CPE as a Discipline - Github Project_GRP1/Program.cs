@@ -31,6 +31,10 @@ namespace CPE_as_a_Discipline___Github_Project_GRP1
 
             Console.WriteLine("Hello github sana mag work to");
 
+            //KYLE JOSHUA RENDON
+
+            Console.WriteLine("bahog lubot");
+
 
         }
     }
