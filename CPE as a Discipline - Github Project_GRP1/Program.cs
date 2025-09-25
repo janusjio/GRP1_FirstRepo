@@ -35,6 +35,9 @@ namespace CPE_as_a_Discipline___Github_Project_GRP1
 
             Console.WriteLine("bahog lubot");
 
+            //ERIKA KOIZUMI
+
+            Console.WriteLine("kaulion nako");
 
         }
     }
