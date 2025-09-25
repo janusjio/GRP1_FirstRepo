@@ -10,6 +10,17 @@ namespace CPE_as_a_Discipline___Github_Project_GRP1
     {
         static void Main(string[] args)
         {
+
+            Console.WriteLine("Hello world!");
+
+            int x = 1;
+            int y = 2;
+
+            int sum = x + y;
+
+            Console.WriteLine("{0} + {1} = {2}", x, y, sum);
+
+
         }
     }
 }
