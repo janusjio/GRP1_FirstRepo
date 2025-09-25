@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPE as a Discipline - Github Project_GRP1", "CPE as a Discipline - Github Project_GRP1\CPE as a Discipline - Github Project_GRP1.csproj", "{448B880D-196D-4F5D-8199-5FE27636EB4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{448B880D-196D-4F5D-8199-5FE27636EB4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{448B880D-196D-4F5D-8199-5FE27636EB4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{448B880D-196D-4F5D-8199-5FE27636EB4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{448B880D-196D-4F5D-8199-5FE27636EB4F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C7F31F1-F748-4D1D-8153-F61A60F26F77}
+	EndGlobalSection
+EndGlobal
